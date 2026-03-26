@@ -17,13 +17,13 @@ const LoginForm = () => {
             </h1>
             <form onSubmit={handleSubmit}>
 <div>
-    <label>Username</label>
-    <input type='text' value={username}
+    <label htmlFor="username">Username</label>
+    <input id="username" type='text' value={username}
     onChange={(e)=>setUsername(e.target.value)}/>
-  <label>Password:</label>
-  <input type='password' value={password}
+  <label htmlFor="password">Password:</label>
+  <input id="password" type='password' value={password}
   onChange={(e) => setPassword(e.target.value)} />
- <button type='submit'>Login</button>
+ <button type='submit'>Submit</button>
    </div>
    </form>
    </div>
